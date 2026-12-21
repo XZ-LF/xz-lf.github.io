@@ -1,0 +1,41 @@
+name: Sync Novels from Google Docs
+
+on:
+  # Adds a manual "Run workflow" button in the GitHub Actions tab
+  workflow_dispatch:
+
+  # Runs automatically once a day at 00:00 Thailand time (17:00 UTC)
+  schedule:
+    - cron: "0 17 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Fetch Google Docs into novels/cache
+        run: node scripts/sync-novels.mjs
+
+      - name: Commit and push updated cache
+        run: |
+          if [ -z "$(git status --porcelain novels/cache novels/data/novels.json sitemap.xml)" ]; then
+            echo "No changes detected."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add novels/cache novels/data/novels.json sitemap.xml
+          git commit -m "chore(novels): sync cached volumes from Google Docs"
+          git push

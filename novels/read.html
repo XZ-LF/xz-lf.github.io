@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" data-reader-theme="paper">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reading | FATE_DEV Novels</title>
+  <meta name="description" content="Book-style novel reader by FATE_DEV." />
+  <link id="canonicalLink" rel="canonical" href="https://xz-lf.github.io/novels/read.html" />
+  <link rel="stylesheet" href="css/novels.css" />
+</head>
+<body class="reader-body">
+
+  <!-- Top Controls -->
+  <header class="top-bar reader-bar">
+    <div class="bar-left">
+  <a href="index.html" class="bar-btn">← Library</a>
+  <button id="chaptersBtn" class="bar-btn" title="Chapters">☰ Chapters</button>
+  <select id="volumeSelect" class="bar-select" aria-label="Select Volume"></select>
+  <button id="syncBtn" class="bar-btn icon-btn" title="Refresh from Google Docs">↻</button>
+</div>
+
+    <div class="bar-center">
+      <h1 id="readerTitle" class="reader-book-title">Loading...</h1>
+      <span id="pageIndicator" class="reader-page-meta"></span>
+    </div>
+
+    <div class="bar-right">
+      <button id="layoutToggleBtn" class="bar-btn" title="Switch 1-Page / 2-Page Book View">📖 2-Page</button>
+      <div class="font-controls">
+        <button id="fontDownBtn" class="bar-btn icon-btn" title="Smaller text">A-</button>
+        <button id="fontUpBtn" class="bar-btn icon-btn" title="Larger text">A+</button>
+      </div>
+      <div class="theme-switcher">
+        <button class="theme-pill" data-theme-set="paper">Paper</button>
+        <button class="theme-pill" data-theme-set="sepia">Sepia</button>
+        <button class="theme-pill" data-theme-set="night">Night</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Slide-out Chapters Drawer (Auto-generated from Google Docs Heading 1) -->
+  <div id="drawerBackdrop" class="drawer-backdrop"></div>
+  <aside id="chaptersDrawer" class="chapters-drawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Chapters</h2>
+      <button id="chaptersCloseBtn" class="bar-btn icon-btn" aria-label="Close chapters">&times;</button>
+    </div>
+    <nav id="chaptersList" class="chapters-list">
+      <p class="drawer-empty">Loading chapters...</p>
+    </nav>
+  </aside>
+
+  <!-- Book Stage -->
+  <main class="book-stage">
+    <button id="prevBtn" class="side-nav prev-nav" aria-label="Previous Page">‹</button>
+
+    <article id="bookSpread" class="book-spread mode-two-page" aria-live="polite">
+      <div class="reader-loading">Loading volume from Google Docs...</div>
+    </article>
+
+    <button id="nextBtn" class="side-nav next-nav" aria-label="Next Page">›</button>
+  </main>
+
+  <!-- Bottom Scrubber & Navigation -->
+  <footer class="bottom-controls">
+    <button id="mobilePrevBtn" class="bar-btn">← Prev</button>
+
+    <div class="progress-wrap">
+      <input id="pageSlider" type="range" min="1" max="1" value="1" aria-label="Jump to page" />
+      <span id="sliderLabel">1 / 1</span>
+    </div>
+
+    <button id="mobileNextBtn" class="bar-btn">Next →</button>
+  </footer>
+
+  <!-- Click-to-Zoom Lightbox for Page Illustrations -->
+  <div id="imgModal" class="img-modal" aria-hidden="true">
+    <button id="imgModalClose" class="img-modal-close" aria-label="Close">&times;</button>
+    <img id="imgModalTarget" src="" alt="Illustration Preview" referrerpolicy="no-referrer" />
+  </div>
+
+  <script src="js/reader.js"></script>
+</body>
+</html>

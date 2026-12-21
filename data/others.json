@@ -1,3 +1,10 @@
 [
-
+    {
+    "id": "novels",
+    "title": "My Novels",
+    "tag": "Writing / Books",
+    "image": "assets/others/novels_banner.jpg",
+    "description": "Original web novels and illustrated volumes, readable directly in a book-style viewer.",
+    "link": "novels/"
+    }
 ]
