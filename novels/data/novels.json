@@ -6,7 +6,11 @@
       "title": "ETHRIX",
       "author": "FATE_DEV",
       "status": "Ongoing",
-      "tags": ["Fantasy", "Action", "Illustrated"],
+      "tags": [
+        "Fantasy",
+        "Action",
+        "Illustrated"
+      ],
       "synopsis": "A story following the main protagonist Lunazeath, a boy who defies fate itself. A single speck of dust in the vast and infinite universe that caught the eyes of unknown threats, how will he and his companions fare against them, and what will this journey amongst infinite possibilities lead them to?",
       "volumes": [
         {
@@ -14,7 +18,7 @@
           "title": "",
           "cover": "../assets/covers/ethrix1.png",
           "docId": "1ZooYWM-n51bbwAm152jWwFTwW1ZQNjzCpV-gG75G4Jg",
-          "staticHtml": "",
+          "staticHtml": "cache/ethrix-v1.html",
           "summary": "The beginning of conflicts! A mysterious man that aims to rid of Lunazeath has invaded!"
         },
         {
@@ -22,7 +26,7 @@
           "title": "",
           "cover": "../assets/covers/ethrix2.png",
           "docId": "1RXsXgBhmQAYYewTnydzDPeko0xAicqTKNL6VZKHdOIg",
-          "staticHtml": "",
+          "staticHtml": "cache/ethrix-v2.html",
           "summary": "A story about the boy who became the vessel for life. Where does his journey after this lead to? And how will his path converge with that of K012?"
         },
         {
@@ -30,7 +34,7 @@
           "title": "",
           "cover": "",
           "docId": "1Qmf0DT4Jam9g0rKuG5NxHlj6vEkV6_CW0llEzrLeyS4",
-          "staticHtml": "",
+          "staticHtml": "cache/ethrix-v3.html",
           "summary": "Work In Progress"
         }
       ]
