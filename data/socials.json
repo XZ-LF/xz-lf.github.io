@@ -21,9 +21,16 @@
     "link": "https://github.com/XZ-LF"
   },
   {
+    "id": "discord",
+    "title": "Discord User",
+    "description": "My official Discord profile",
+    "icon": "💬",
+    "link": "https://discord.com/users/550873224624472115"
+  },
+  {
     "id": "pertinax",
     "title": "[Pertinax] Discord Community",
-    "description": "Community server for ETHRIX's studio, Perti nax",
+    "description": "Community server for ETHRIX's studio, Pertinax",
     "icon": "💬",
     "link": "https://discord.gg/uwX6EtKDJp"
   }
